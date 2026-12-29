@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RaceFlags.Core/RaceFlags.Core.csproj" />
+    <Project Path="src/RaceFlags.App/RaceFlags.App.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RaceFlags.Tests/RaceFlags.Tests.csproj" />
+  </Folder>
+</Solution>
+
